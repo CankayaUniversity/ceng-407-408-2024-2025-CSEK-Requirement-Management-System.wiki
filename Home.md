@@ -24,7 +24,7 @@
 - [Project Plan](PP.md)  
 
 
-- [Literature Review](LR.md)  
+- [Literature Review](LITERATURE REVIEW.md)  
 
 
 - [Software Requirements Specification](SRS.md)  
