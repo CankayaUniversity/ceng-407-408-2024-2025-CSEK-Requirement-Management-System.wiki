@@ -21,9 +21,6 @@
 
 ### Documents
 
-- [Project Plan](PP.md)  
-
-
 - [Literature Review](literaturereview.md)  
 
 
