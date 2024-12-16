@@ -591,6 +591,8 @@ These assumptions represent the basic principles underlying the planning and imp
 
 ### 3.4. Use Cases
 
+---
+
 ![Figure 1- Use Case-1](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase1.png?raw=true)
 ### UC-1.1: Log In
 
@@ -612,6 +614,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** Role assigned to the target user.
 
+---
 
 ![Figure 2- Use Case-2](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase2.png?raw=true)
 
@@ -624,7 +627,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** Check links to other requirement module types and generate a unique identifier for the created requirement.
 
----
+
 
 ### UC-2.2: Create New Subheading to a Requirement Module
 **Description:** The system shall allow system engineers to divide system requirements into subheadings, such as Functional Requirements, Non-Functional Requirements.
@@ -635,7 +638,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** Check links to the parent requirement module and generate a unique identifier for the created subheading.
 
----
+
 
 ### UC-2.3: Assign Attribute to a Requirement
 **Description:** The system shall allow system engineers to assign each requirement to a specific attribute.
@@ -646,7 +649,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** The system adds a new attribute to the requirement as a column.
 
----
+
 
 ### UC-2.4: Underline or Make Bold
 **Description:** The system shall allow system engineers to underline important points and bold text when needed.
@@ -657,7 +660,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** The system underlines or applies bold formatting to selected parts of a requirement.
 
----
+
 
 ### UC-2.5: View Requirements in a Module or Subheading
 **Description:** The system shall allow reviewers to view all user requirements in a read-only mode.
@@ -667,6 +670,8 @@ These assumptions represent the basic principles underlying the planning and imp
 **Preconditions:** Requirements must be defined already.
 
 **Postconditions:** Reviewers access and review requirements without modifying them.
+
+---
 
 ![Figure 3- Use Case-3](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase3.png?raw=true)
 
@@ -679,7 +684,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** The system shall display an impact analysis when a requirement is linked or unlinked.
 
----
+
 
 ### UC-3.2: Filter Requirements
 **Description:** The system shall allow users to filter requirements based on their traceability status (e.g., linked or unlinked).
@@ -689,6 +694,8 @@ These assumptions represent the basic principles underlying the planning and imp
 **Preconditions:** Requirements must be defined already.
 
 **Postconditions:** The system applies the filter to the analysis.
+
+---
 
 ![Figure 4- Use Case-4](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase4.png?raw=true)
 
@@ -701,7 +708,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** The system writes change to the history log and displays suspicion by marking relevant requirements with colored stars. Also, changes can be undone.
 
----
+
 
 ### UC-4.2: Delete Requirement
 **Description:** The system shall allow system engineers to delete existing requirements.
@@ -712,6 +719,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** The system writes deletion to the history log and displays suspicion by marking relevant requirements with colored stars. Also, deleted requirements can be recovered.
 
+---
 
 ![Figure 5- Use Case-5](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase5.png?raw=true)
 
@@ -724,7 +732,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** The system shall provide versioning for baselines, allowing multiple baselines to be created and stored.
 
----
+
 
 ### UC-5.2: Delete a Baseline
 **Description:** The system shall allow admin to delete obsolete baselines after proper review.
@@ -735,7 +743,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** Selected baselines will be removed from storage.
 
----
+
 
 ### UC-5.3: Display Baseline
 **Description:** The system shall display to users for comparing baselines to identify changes between versions.
@@ -745,6 +753,8 @@ These assumptions represent the basic principles underlying the planning and imp
 **Preconditions:** Baseline must be created already.
 
 **Postconditions:** Requirements releases will be displayed together column by column for easy comparison.
+
+---
 
 ![Figure 6- Use Case-6](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase6.png?raw=true)
 
@@ -758,6 +768,9 @@ These assumptions represent the basic principles underlying the planning and imp
 **Postconditions:** The system exports selected modules as MS Word format.
 
 
+---
+
+
 ![Figure 7- Use Case-7](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usecases/usecase1.png?raw=true)
 
 ### UC-7.1: Store Requirement Modules to Database
@@ -769,7 +782,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** Ensures that all modules (user, system and subheading requirements) are securely stored and accessible for future reference.
 
----
+
 
 ### UC-7.2: Store Baselines to Database
 **Description:** The system shall allow admins to save all baselines to the PostgreSQL database.
@@ -780,6 +793,7 @@ These assumptions represent the basic principles underlying the planning and imp
 
 **Postconditions:** Enables secure storage of baseline configurations for version control and traceability.
 
+---
 
 ### 3.5. System Attributes
 
