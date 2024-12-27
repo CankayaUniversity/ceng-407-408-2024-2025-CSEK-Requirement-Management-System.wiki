@@ -21,13 +21,13 @@
 
 ### Documents
 
-- [Project Plan](Project Plan)  
+- [Project Plan](Project-Plan)  
 
 
-- [Literature Review](Literature Review)  
+- [Literature Review](Literature-Review)  
 
 
-- [Software Requirements Specification](Software Requirements Specification)  
+- [Software Requirements Specification](Software-Requirements-Specification)  
 
  
 
