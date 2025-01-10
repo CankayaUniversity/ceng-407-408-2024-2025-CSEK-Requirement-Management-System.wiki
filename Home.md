@@ -31,5 +31,7 @@
 
 - [Software Design Document](Software-Design-Document)  
 
+- [Project Report](https://sarperbar.github.io/projectwebpage/pdfs/pr.pdf)  
+
  
 
