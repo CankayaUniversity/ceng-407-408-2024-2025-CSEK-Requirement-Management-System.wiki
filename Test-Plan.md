@@ -330,7 +330,9 @@ The following exit criteria must be satisfied for the test process to be conside
 - Functional and safety requirements are fully satisfied.
 
  # <a name="_toc194085205"></a>**REFERENCES**
+  <a name="_ref67983807"></a>- [CSEK Software Requirements Specification](Software-Requirements-Specification)  
   <a name="_ref67983807"></a>- [CSEK Software Design Document](Software-Design-Document)  
+  
 
 
  # <a name="_toc194085206"></a>**TEST DESIGN SPECIFICATIONS**
