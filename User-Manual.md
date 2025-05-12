@@ -44,7 +44,7 @@ Connections between related requirements can be visualized to ensure traceabilit
 
 ### 2.1 Login Page
 
-![Login Page](images/login.png)
+![Login Page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/usermanual/login.png)
 
 When the application is first launched, users are directed to the login page. To access the system, users must enter their username and password. After successful authentication, users are redirected to the main interface of the application.
 
