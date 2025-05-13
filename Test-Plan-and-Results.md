@@ -1139,7 +1139,7 @@ Errors should be pointed out with clear and understandable messages.
 |Cleanup|Delete test baseline from database if needed|  
 
 
-## <a name="_toc194085286"></a>*Test Results*
+# <a name="_toc194085286"></a>**Test Results**
 
 TC_ID | Priority | Date_Run | Run_By | Result | Definition
 -- | -- | -- | -- | -- | --
