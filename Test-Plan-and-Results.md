@@ -218,6 +218,7 @@ Table of Contents
 
 [7.42	DB.ST.02	35](#_toc194085285)
 
+[8. Test Results        36](#_toc194085286)
 
 
 
@@ -1138,7 +1139,7 @@ Errors should be pointed out with clear and understandable messages.
 |Cleanup|Delete test baseline from database if needed|  
 
 
-
+## <a name="_toc194085286"></a>**8. Test Results**
 
 TC_ID | Priority | Date_Run | Run_By | Result | Definition
 -- | -- | -- | -- | -- | --
