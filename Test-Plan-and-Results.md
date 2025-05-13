@@ -1112,7 +1112,7 @@ Errors should be pointed out with clear and understandable messages.
 
 
 
-1  ## <a name="_toc194085284"></a>**DB.ST.01**
+  ## <a name="_toc194085284"></a>**DB.ST.01**
 
 |TC\_ID|DB.ST.01|
 | :- | :- |
@@ -1139,7 +1139,7 @@ Errors should be pointed out with clear and understandable messages.
 |Cleanup|Delete test baseline from database if needed|  
 
 
-## <a name="_toc194085286"></a>**8. Test Results**
+## <a name="_toc194085286"></a>*8. Test Results*
 
 TC_ID | Priority | Date_Run | Run_By | Result | Definition
 -- | -- | -- | -- | -- | --
