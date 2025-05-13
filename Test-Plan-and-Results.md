@@ -494,7 +494,7 @@ Unauthorized access must be prevented.
 | :-: | :-: | :-: | :-: |
 |SC.ENC.01|3\.3.2|H|Check encryption of data|
 |SC.AC.01|3\.3.2|H|Try accessing admin page without login|
-1  ## <a name="_toc194085234"></a>**Usability (US)**
+   ## <a name="_toc194085234"></a>**Usability (US)**
    ### <a name="_toc194085235"></a>**Subfeatures to be tested**
    #### **Navigation (US.NV)**
  Users should take no more than four clicks.
