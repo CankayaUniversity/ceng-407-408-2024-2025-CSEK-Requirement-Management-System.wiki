@@ -305,7 +305,7 @@ This section describes the general rules used to pass or fail test cases for the
 - In performance tests, if the system response time is below the specified limits.
 - Data integrity is maintained and the system does not cause any loss of information.
 
- 	  **Fail Criteria:**
+**Fail Criteria:**
 
 - If the tested feature does not produce the expected result or causes an error.
 - If the system does not satisfy the functional requirements.
