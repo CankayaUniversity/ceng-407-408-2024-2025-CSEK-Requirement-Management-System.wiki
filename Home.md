@@ -35,7 +35,7 @@
 
 - [407 Project Report](https://sarperbar.github.io/projectwebpage/pdfs/pr.pdf)  
 
-- [408 Project Report](documents/408 Project Report.pdf)  
+- [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/408%20Project%20Report.pdf)  
 
 - [Test Plan](Test-Plan)  
 
