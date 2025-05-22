@@ -45,6 +45,12 @@
 
 - [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-CSEK-Requirement-Management-System/blob/main/documents/Project%20Poster.pdf) 
 
+- [Project Demo](https://www.youtube.com/watch?v=r8tkm9AJ0Bc&t=8s) 
+
+
+
+
+
 
  
 
